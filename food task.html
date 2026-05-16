@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress</title>
+    <style>
+    
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            color: white;
+            height: 100px;
+            
+           
+            padding: 15px 30px;
+        }
+        .logo {
+            font-weight: bolder;
+            font-size: 30px;
+        }
+        .list {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            
+        }
+        .list a{
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            
+        }
+        .hero {
+            position: relative;
+        }
+        .style {
+              position: absolute;
+              top: 40%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+              color:white;
+              font-size: 300px;
+        }
+        .new{
+             position: absolute;
+             top: 55%;
+             left: 50%;
+             transform: translate(-50%, -50%);
+            color:white;
+            font-size: 40px;
+        }
+        .container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.food{
+    width: 300px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.food img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.price{
+    color: blue;
+}
+
+button{
+    background: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.footer{
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    color: white;
+}
+@media screen and (max-width: 768px)
+{
+    .nav{
+        height: auto;
+        flex-direction: column;
+        gap: 10px;
+    }
+   
+        .list{
+        flex-direction: column;
+        align-items: center;
+    }
+    .style{
+        font-size: 50px;
+    }
+
+
+   
+}
+        
+
+        
+        
+        
+
+       
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="logo">FoodExpress</div>
+        <div class="list">
+            <a href="#">HOME</a>
+            <a href="#">MENU</a>
+            <a href="#">OFFERS</a>
+            <a href="#">CONTACT</a>
+
+        </div>
+    </div>
+    <div class="hero">
+        <img src="download (1).jpg" style="height: 420px;width: 100%;">
+        <h1 class="style">Delicious Food Delivered Fast</h1>
+        <h4 class="new">Order your favourite meals</h4>
+    </div>
+
+    <div class="container">
+
+    <div class="food">
+        <img src="images (1).jpg">
+        <h3>burger</h3>
+        <p>Cheesy burger with fresh toppings</p>
+        <h3 class="price">$99</h3>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="images (2).jpg">
+        <h3>pizza</h3>
+        <p>Loaded  with cheese</p>
+        <h3 class="price">$399</h3>
+        <button>Order Now</button>
+    </div>
+
+    <div class="food">
+        <img src="download.jpg">
+        <h3>donuts</h3>
+        <p>Creamy white sauce </p>
+        <h3 class="price">$249</h3>
+        <button>Order Now</button>
+    </div>
+
+</div>
+<div class="footer">&copy; 2026 FoodExpress</div>
+
+    
+</body>
+</html>
